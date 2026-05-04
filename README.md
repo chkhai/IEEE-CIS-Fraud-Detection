@@ -3,7 +3,7 @@ Kaggle IEEE-CIS-Fraud-Detection ქომფეთიშენის მიზ�
 
 ### რეპოზიტორიის სტრუქტურა
 ```
-Housing-Prices/
+IEEE-CIS-Fraud-Detection/
 ├── model_experiment_logistic.ipynb       -- ფაილი რომელშიც გავტესტე ლოჯისტიკ ალგორითმი
 ├── model_experiment_randomforest.ipynb    -- ფაილი რომელშიც გავტესტე რანდომ ფორესტის ალგორითმი
 ├── model_experiment_xgboost.ipynb      -- ფაილი რომელშიც გავტესტე xgboost-ის ალგორითმი
